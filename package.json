@@ -152,7 +152,7 @@
     "react-virtualized": "^9.22.5",
     "reactstrap": "^9.2.2",
     "realm": "^12.9.0",
-    "semver": "^7.6.0",
+    "semver": "^7.8.6",
     "uuid": "^9.0.1"
   },
   "devDependencies": {
